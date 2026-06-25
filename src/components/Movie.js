@@ -46,7 +46,7 @@ const Movie = ({ movie }) => {
         {movie.title} | {movie.release_Date}
       </h4>
       <ImageConatiner>
-        <img src={movie.poster_src} />
+        <img src={movie.poster_src} alt={movie.title} />
       </ImageConatiner>
       <p>{movie.description}</p>
     </Container>
